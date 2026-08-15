@@ -1,0 +1,143 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 7 0 R 10 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+/MediaBox [ 0.0 0.0 595 842 ]
+/Parent 2 0 R
+/Contents 6 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+6 0 obj
+<<
+/Length 191
+>>
+stream
+BT
+/F1 12 Tf
+1 0 0 1 72 770 Tm (docuseal-ce-patch fixture - page 1 of 3) Tj
+1 0 0 1 72 752 Tm () Tj
+1 0 0 1 72 734 Tm (This is synthetic text used only to test POST /api/templates/pdf.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 8 0 R
+>>
+>>
+/MediaBox [ 0.0 0.0 595 842 ]
+/Parent 2 0 R
+/Contents 9 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+9 0 obj
+<<
+/Length 191
+>>
+stream
+BT
+/F1 12 Tf
+1 0 0 1 72 770 Tm (docuseal-ce-patch fixture - page 2 of 3) Tj
+1 0 0 1 72 752 Tm () Tj
+1 0 0 1 72 734 Tm (This is synthetic text used only to test POST /api/templates/pdf.) Tj
+ET
+endstream
+endobj
+10 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 11 0 R
+>>
+>>
+/MediaBox [ 0.0 0.0 595 842 ]
+/Parent 2 0 R
+/Contents 12 0 R
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+12 0 obj
+<<
+/Length 191
+>>
+stream
+BT
+/F1 12 Tf
+1 0 0 1 72 770 Tm (docuseal-ce-patch fixture - page 3 of 3) Tj
+1 0 0 1 72 752 Tm () Tj
+1 0 0 1 72 734 Tm (This is synthetic text used only to test POST /api/templates/pdf.) Tj
+ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000126 00000 n 
+0000000175 00000 n 
+0000000307 00000 n 
+0000000377 00000 n 
+0000000619 00000 n 
+0000000751 00000 n 
+0000000821 00000 n 
+0000001063 00000 n 
+0000001198 00000 n 
+0000001269 00000 n 
+trailer
+<<
+/Size 13
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1512
+%%EOF
